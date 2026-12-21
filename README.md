@@ -1,3 +1,3 @@
 # Git-collab
 ini untuk Tugaspraktik#11
-*Imtiyaz - Kalikotes, Klaten
+*Imtiyaz - Kalikotes, Klaten 
